@@ -1,0 +1,2 @@
+PIL is NOT available
+matplotlib is NOT available

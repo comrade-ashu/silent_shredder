@@ -1,0 +1,2 @@
+Header: b'\x89PNG\r\n\x1a\n'
+Valid PNG signature
